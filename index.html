@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Two Leaves Tea Clone</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">FREE US SHIPPING FOR ORDERS OVER $75</div>
+
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <!-- Left -->
+
+        <div class="nav-left">
+          <a href="#">
+            Shop
+            <span>⌄</span>
+          </a>
+          <a href="#">
+            Learn
+            <span>⌄</span>
+          </a>
+          <a href="#">
+            Reviews
+            <i class="fa-regular fa-star"></i>
+          </a>
+        </div>
+        <!-- Logo -->
+        <div class="logo">
+          <img src="/images/logo.png" />
+        </div>
+
+        <!-- Right -->
+        <div class="nav-right">
+          <a href="#">MY ACCOUNT</a>
+          <a href="#">CAFE & WHOLESALE PARTNERS</a>
+          <a href="#">TEA JOURNAL</a>
+        </div>
+
+        <!-- Cart -->
+        <div class="cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>0</span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Slider Section -->
+    <section class="slider-section">
+      <!-- Radio Buttons -->
+      <input type="radio" name="slider" id="slide1" checked />
+      <input type="radio" name="slider" id="slide2" />
+      <!-- Slide 1 -->
+      <div class="slide first-slide">
+        <!-- Background Image -->
+        <img src="images/cere-memorial_matcha_wide.webp" class="bg-image" />
+        <!-- Left Content -->
+        <div class="slide-content">
+          <h1>
+            Cere- <br />
+            Memorial <br />
+            Day Sale
+          </h1>
+          <p>
+            Refresh your summer ritual with organic ceremonial matcha. Enjoy 20%
+            off ceremonial matcha tins this Memorial Day weekend.
+          </p>
+          <h3>
+            Use code:
+            <span>CERE-MEMORIAL-DAY</span>
+            at checkout and save.
+          </h3>
+          <h4>Discount valid from Friday, May 22 through Monday, May 25</h4>
+          <button>Shop Now</button>
+        </div>
+
+        <!-- Right Arrow -->
+
+        <label for="slide2" class="next-arrow">
+          <i class="fa-solid fa-angle-right"></i>
+        </label>
+      </div>
+
+      <!-- Slide 2 -->
+
+      <div class="slide second-slide">
+        <!-- Background Image -->
+
+        <img src="images/AlpineBerry.webp" class="bg-image" />
+
+        <!-- Left Arrow -->
+
+        <label for="slide1" class="prev-arrow">
+          <i class="fa-solid fa-angle-left"></i>
+        </label>
+
+        <!-- Content -->
+        <div class="slide-content second-content">
+          <h1>
+            A cup that fits <br />
+            the moment.
+          </h1>
+          <p>
+            From compostable whole leaf tea sachets and iced tea to tea lattes
+            and matcha, we've got something for everyone.
+          </p>
+          <button>Shop Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Section -->
+
+    <section class="product-section">
+      <!-- Heading -->
+
+      <div class="product-heading">
+        <h1>
+          A <span>great</span> cup starts with a careful <br />
+          pluck - the top two leaves and a bud.
+        </h1>
+      </div>
+
+      <!-- Best Seller Tag -->
+
+      <div class="best-seller">
+        <h3>BEST SELLERS</h3>
+      </div>
+
+      <!-- Product Cards -->
+
+      <div class="product-container">
+        <!-- Card 1 -->
+
+        <div class="product-card green">
+          <div class="product-image">
+            <img src="images/card1.webp" alt="" />
+          </div>
+          <h2>Organic Tropical Green Tea</h2>
+          <h4>From $11.95</h4>
+          <p>
+            Organic Tropical Green is a fruity and fun take on a classic green
+            tea.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="product-card yellow">
+          <div class="product-image">
+            <img src="images/bundle-herbal-tea-trio-featured-image.avif" alt="" />
+          </div>
+          <h2>Herbal Tea Trio</h2>
+          <h4>$33.30</h4>
+          <p>A trio of soothing herbal teas.</p>
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="product-card mint">
+          <div class="product-image">
+            <img src="images/peppermint_naked_featured.avif" alt="" />
+          </div>
+          <h2>Organic Peppermint - 50 Naked Tea Sachets</h2>
+          <h4>$21.95</h4>
+          <p>
+            Organic Peppermint tea made from peppermint grown in Washington
+            State.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+
+        <div class="product-card blue">
+          <div class="product-image">
+            <img src="images/Bamboo_Tea_Chest.avif" alt="" />
+          </div>
+
+          <h2>Classic Bamboo Tea Chest</h2>
+
+          <h4>$42.95</h4>
+
+          <p>A bamboo tea box with different tea sachets.</p>
+        </div>
+
+        <!-- Card 5 -->
+
+        <div class="product-card lime">
+          <div class="product-image">
+            <img src="images/Latte_Mix.avif" alt="" />
+          </div>
+
+          <h2>Nice Matcha Tea Latte Mix</h2>
+
+          <h4>From $12.95</h4>
+
+          <p>Matcha latte mix for smooth and creamy tea.</p>
+        </div>
+
+        <!-- Card 6 -->
+
+        <div class="product-card peach">
+          <div class="product-image">
+            <img src="images/Latte_Mix_b400f40c-730f-4122-9058-cfc4e5bf8faf.avif" alt="" />
+          </div>
+
+          <h2>Nice Chai Tea Latte Mix</h2>
+
+          <h4>From $12.95</h4>
+
+          <p>Chai tea latte mix with rich spicy flavor.</p>
+        </div>
+      </div>
+
+      <!-- Button -->
+
+      <div class="explore-btn">
+        <button>Explore All Teas</button>
+      </div>
+    </section>
+
+    <!-- Discover Section -->
+<section class="discover-section">
+    <div class="discover-container">
+        <!-- Discover Tag -->
+        <div class="discover-tag">
+            <h3>DISCOVER</h3>
+        </div>
+        <!-- Heading -->
+        <div class="discover-heading">
+            <h1>
+                Let’s find a cup that fits the
+                <span>moment.</span> <br>
+                What are you searching for?
+            </h1>
+        </div>
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" placeholder="">
+        </div>
+        <!-- Small Text -->
+        <p class="explore-text">
+            OR EXPLORE BY VIBE...
+        </p>
+        <!-- Tags -->
+        <div class="tag-container">
+            <button>A Sweet Treat</button>
+            <button>Evening Unwind</button>
+            <button>Focused & Clear</button>
+            <button>Caffeine!</button>
+            <button>Caffeine-Free</button>
+            <button>Ceremony-Worthy</button>
+            <button>Whole Leaf</button>
+            <button>Over Ice</button>
+            <button>Lattes</button>
+            <button>Black Tea</button>
+            <button>Green Tea</button>
+            <button>Herbal Tea</button>
+            <button>Organic</button>
+            <button>Barista Favorite</button>
+            <button>Calm & Cozy</button>
+            <button>Fruit Forward</button>
+        </div>
+    </div>
+</section>
+
+<!-- Origins Section -->
+<section class="origins-section">
+    <!-- Background Image -->
+    <img src="images/forest.webp" alt="" class="forest-bg">
+    <!-- Overlay -->
+    <div class="overlay"></div>
+    <!-- Content -->
+    <div class="origins-content">
+        <!-- Small Tag -->
+        <div class="origin-tag">
+            <h3>OUR ORIGINS</h3>
+        </div>
+        <!-- Main Heading -->
+        <h1>
+            BORN IN <br>
+            COLORADO
+        </h1>
+        <!-- Paragraph -->
+        <p>
+            Our founder, Richard, started Two Leaves and a Bud
+            in pursuit of a truly great cup. Two decades later,
+            that same care and curiosity guide everything we make.
+        </p>
+        <!-- Button -->
+        <button>Our Story</button>
+    </div>
+</section>
+
+<!-- Reviews Section -->
+<section class="reviews-section">
+    <!-- Heading Area -->
+    <div class="reviews-heading">
+        <div class="review-tag">
+            <h3>REVIEWS</h3>
+        </div>
+        <h1>
+            Loved by tea people
+            <span>everywhere.</span> <br>
+            Here’s what they’re saying.
+        </h1>
+    </div>
+    <!-- Review Cards -->
+    <div class="reviews-container">
+        <!-- Card 1 -->
+        <div class="review-card peach">
+            <div class="review-text">
+                <h2>
+                    “The right amount <br>
+                    of spice.”
+                </h2>
+
+                <p>Angelina R.</p>
+            </div>
+            <div class="review-product">
+                <div class="small-product">
+                    <img src="images/organic_high_mountain_chai_tea_sachet_featured.avif" alt="">
+                    <h4>
+                        ORGANIC <br>
+                        MOUNTAIN <br>
+                        HIGH CHAI
+                    </h4>
+                </div>
+                <button>Shop</button>
+            </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="review-card green">
+            <div class="review-text">
+                <h2>
+                    “This drink is incredibly refreshing, especially when served over ice. It’s light, crisp, and instantly cooling, making it perfect for a quick refresh any time of day. ”
+                </h2>
+                <p>Jacob K.</p>
+            </div>
+            <div class="review-product">
+                <div class="small-product">
+                    <img src="images/Latte_Mix.avif" alt="">
+                    <h4>
+                        ORGANIC <br>
+                        MATCHA <br>
+                        MINT
+                    </h4>
+                </div>
+                <button>Shop</button>
+            </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="review-card yellow">
+            <div class="review-text">
+                <h2>
+                    “One sip and you can feel the difference—clean energy, rich flavor, and all the good stuff your body loves. Literally liquid GOLD”
+                </h2>
+                <p>Harrison G.</p>
+            </div>
+            <div class="review-product">
+                <div class="small-product">
+                    <img src="images/TwoRoots_500g_front.webp" alt="">
+                    <h4>
+                        TWO ROOTS <br>
+                        GOLDEN <br>
+                        LATTE MIX
+                    </h4>
+                </div>
+                <button>Shop</button>
+            </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="review-card light-green">
+            <div class="review-text">
+                <h2>
+                    “Soo tasty and <br>
+                    energizing.”
+                </h2>
+                <p>Gracie M.</p>
+            </div>
+            <div class="review-product">
+                <div class="small-product">
+                    <img src="images/card1.webp" alt="">
+                    <h4>
+                        ORGANIC <br>
+                        TROPICAL <br>
+                        GREEN TEA
+                    </h4>
+                </div>
+                <button>Shop</button>
+            </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="review-card purple">
+            <div class="review-text">
+                <h2>
+                    “The perfect start <br>
+                    to my day.”
+                </h2>
+                <p>Jorge F.</p>
+            </div>
+            <div class="review-product">
+                <div class="small-product">
+                    <img src="images/Naked_Tea.webp" alt="">
+                    <h4>
+                        JASMINE <br>
+                        PETAL
+                    </h4>
+                </div>
+                <button>Shop</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Cafe Section-->
+<section class="cafe-section">
+  <!-- Left Image -->
+  <div class="cafe-image">
+    <img src="images/Our_Cafe_Wholesale_Partners.webp" alt="">
+  </div>
+  <!--Right Content-->
+  <div class="cafe-content">
+    <h1>
+      Our Cafe & <br>
+      Wholesale Partners
+    </h1>
+    <p>
+      From local cafés to national chains, our teas
+      power thousands of baristas every day.
+    </p>
+    <button>Learn More</button>
+  </div>
+</section>
+
+<!-- Footer Banner -->
+<section class="footer-banner">
+ <img src="images/tea leaves.webp" alt="">
+ <div class="banner-box">
+  <h1>
+   Great Tea. <br>
+   In Good <br>
+   Company.
+  </h1>
+  <p>
+   Discover the people, places, and
+   purpose behind every blend.
+  </p>
+  <button>About us</button>
+ </div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+ <div class="footer-content">
+  <h2>STEEP WITH US</h2>
+  <p>
+   Get news stories, brewing tips, and special offers
+   straight to your inbox.
+  </p>
+  <div class="footer-input">
+   <input type="email" placeholder="name@email.com">
+  </div>
+  <button>Submit</button>
+  <!-- Social Icons -->
+  <div class="social-icons">
+   <i class="fa-brands fa-facebook-f"></i>
+   <i class="fa-brands fa-instagram"></i>
+   <i class="fa-brands fa-linkedin-in"></i>
+  </div>
+ </div>
+</footer>
+
+<!-- Last Footer -->
+<section class="last-footer">
+ <div class="footer-links">
+  <!-- Column 1 -->
+  <div class="footer-col">
+   <h3>Tea Varieties</h3>
+   <a href="#">Whole Leaf Tea Sachets</a>
+   <a href="#">Pure Matcha</a>
+   <a href="#">Tea Lattes</a>
+   <a href="#">Iced Tea</a>
+  </div>
+  <!-- Column 2 -->
+  <div class="footer-col">
+   <h3>Collections</h3>
+   <a href="#">Matcha</a>
+   <a href="#">Chai</a>
+   <a href="#">Organic Tea</a>
+   <a href="#">Naked Tea Sachets</a>
+   <a href="#">Black Tea</a>
+   <a href="#">Green Tea</a>
+   <a href="#">Herbal Tea</a>
+   <a href="#">Caffeine-Free</a>
+  </div>
+  <!-- Column 3 -->
+  <div class="footer-col">
+   <h3>Lattes</h3>
+   <a href="#">Nice Matcha</a>
+   <a href="#">Barista Matcha</a>
+   <a href="#">Nice Chai</a>
+   <a href="#">Barista Chai</a>
+  </div>
+  <!-- Column 4 -->
+  <div class="footer-col">
+   <h3>Learn</h3>
+   <a href="#">Our Story</a>
+   <a href="#">Our Spirit</a>
+   <a href="#">FAQ</a>
+   <a href="#">Reviews</a>
+  </div>
+  <!-- Column 5 -->
+  <div class="footer-col">
+   <h3>Tea Journal</h3>
+   <a href="#">All Articles</a>
+   <a href="#">Tea 101</a>
+   <a href="#">Recipes</a>
+   <a href="#">Sustainability</a>
+  </div>
+  <!-- Column 6 -->
+  <div class="footer-col">
+   <h3>Support</h3>
+   <a href="#">Contact</a>
+   <a href="#">My Account</a>
+   <a href="#">Shipping</a>
+   <a href="#">Privacy Policy</a>
+   <a href="#">Terms & Conditions</a>
+  </div>
+ </div>
+ <!-- Bottom Image Area -->
+ <div class="mountain-area">
+  <img src="images/footer-extended_1.png" alt="" class="mountain-img">
+  <img src="images/logo2.png" alt="" class="footer-logo">
+  <p class="copyright">
+   © TWO LEAVES AND A BUD 2026
+  </p>
+ </div>
+</section>
+  </body>
+</html>
